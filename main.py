@@ -1,9 +1,6 @@
 import os
 
-LINE = (
-    "The new plant got the good window and I got the hallway, "
-    "so I will die in the hallway and you will call it sudden."
-)
+LINE = "The new plant got the good window and I got the hallway, so I will die here quietly and you will call it sudden."
 
 
 def main() -> None:
